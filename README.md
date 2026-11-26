@@ -25,7 +25,7 @@ supplier emissions sheet and production register. TraceTonne:
 
 ## Demo video
 
-3-minute narrated walkthrough: [watch the demo](VIDEO_URL) (script in `docs/demo_video_script.md`).
+3-minute narrated walkthrough: [watch the demo](https://drive.google.com/file/d/1W5QNqm6omYB_NQiPwflyGi_G4v7OSmM0/view?usp=sharing) (script in `docs/demo_video_script.md`).
 
 ## Run it
 
