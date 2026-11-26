@@ -1,0 +1,10 @@
+streamlit>=1.40
+pandas>=2.0
+Pillow>=10.1
+pytest>=8.0
+# Original-document viewing for PDFs
+pypdfium2>=4.0
+# Reading the Commission's default-values Excel (scripts/find_default_rows.py)
+openpyxl>=3.1
+# Optional: automatic document extraction (set ANTHROPIC_API_KEY)
+anthropic>=0.40

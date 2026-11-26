@@ -1,0 +1,1063 @@
+[
+  {
+    "file": "DOC-LPG-0712-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "18",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "entry": "E-LPG-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0712-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "18",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-LPG-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0712-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "18",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "entry": "E-LPG-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0712-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "18",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-LPG-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0903-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "12",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "entry": "E-LPG-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0903-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "12",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-LPG-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0903-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "12",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "entry": "E-LPG-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-LPG-0903-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "12",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-LPG-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-HSD-0815-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "5",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2839,
+          0.2266,
+          0.2953
+        ],
+        "entry": "E-HSD-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-HSD-0815-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "5",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-HSD-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-HSD-0815-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "5",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2839,
+          0.2266,
+          0.2953
+        ],
+        "entry": "E-HSD-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-HSD-0815-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Fuel invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "fuel",
+        "value": "5",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-HSD-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1101-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "150",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "entry": "E-WR-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1101-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "150",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1101-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "150",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "entry": "E-WR-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1101-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "150",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-1"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1188-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "160",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "entry": "E-WR-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1188-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "160",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1188-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "160",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "entry": "E-WR-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1188-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "160",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-2"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1240-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "140",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.654,
+          0.2645
+        ],
+        "entry": "E-WR-3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1240-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "140",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1240-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "140",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.654,
+          0.2645
+        ],
+        "entry": "E-WR-3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1240-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "140",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-WR-3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_opening_stock",
+        "value": "30",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6347,
+          0.1995
+        ],
+        "entry": "E-STK-OPEN-NA"
+      },
+      {
+        "role": "precursor_opening_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6508,
+          0.2326
+        ],
+        "entry": "E-STK-OPEN-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_opening_stock",
+        "value": "30",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-OPEN-NA"
+      },
+      {
+        "role": "precursor_opening_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-OPEN-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_opening_stock",
+        "value": "30",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6347,
+          0.1995
+        ],
+        "entry": "E-STK-OPEN-NA"
+      },
+      {
+        "role": "precursor_opening_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6508,
+          0.2326
+        ],
+        "entry": "E-STK-OPEN-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_opening_stock",
+        "value": "30",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-OPEN-NA"
+      },
+      {
+        "role": "precursor_opening_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-OPEN-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p3-clean.png",
+    "variant": "clean",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_closing_stock",
+        "value": "40",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6363,
+          0.1995
+        ],
+        "entry": "E-STK-CLOSE-NA"
+      },
+      {
+        "role": "precursor_closing_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6516,
+          0.2326
+        ],
+        "entry": "E-STK-CLOSE-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p3-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_closing_stock",
+        "value": "40",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-CLOSE-NA"
+      },
+      {
+        "role": "precursor_closing_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-CLOSE-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p3-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_closing_stock",
+        "value": "40",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6363,
+          0.1995
+        ],
+        "entry": "E-STK-CLOSE-NA"
+      },
+      {
+        "role": "precursor_closing_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6516,
+          0.2326
+        ],
+        "entry": "E-STK-CLOSE-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-STOCK-Q3-p3-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Stock register",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_closing_stock",
+        "value": "40",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-CLOSE-NA"
+      },
+      {
+        "role": "precursor_closing_stock",
+        "value": "10",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-STK-CLOSE-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-SUP-A-EM-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Supplier emissions communication",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          1.1016,
+          0.2987
+        ],
+        "entry": "E-SUP-A-NA"
+      },
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.3164,
+          1.1169,
+          0.3318
+        ],
+        "entry": "E-SUP-A-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-SUP-A-EM-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Supplier emissions communication",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SUP-A-NA"
+      },
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SUP-A-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-SUP-A-EM-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Supplier emissions communication",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          1.1016,
+          0.2987
+        ],
+        "entry": "E-SUP-A-NA"
+      },
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.3164,
+          1.1169,
+          0.3318
+        ],
+        "entry": "E-SUP-A-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-SUP-A-EM-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Supplier emissions communication",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SUP-A-NA"
+      },
+      {
+        "role": "precursor_supplier_see",
+        "value": "2.20",
+        "unit": "tCO2e/t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SUP-A-B"
+      }
+    ]
+  },
+  {
+    "file": "DOC-PROD-Q3-p4-clean.png",
+    "variant": "clean",
+    "doc_type": "Production register",
+    "handwritten": true,
+    "expected": [
+      {
+        "role": "production",
+        "value": "400",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2509,
+          0.7355,
+          0.2702
+        ],
+        "entry": "E-PROD-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-PROD-Q3-p4-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Production register",
+    "handwritten": true,
+    "expected": [
+      {
+        "role": "production",
+        "value": "400",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-PROD-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-PROD-Q3-p4-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Production register",
+    "handwritten": true,
+    "expected": [
+      {
+        "role": "production",
+        "value": "400",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2509,
+          0.7355,
+          0.2702
+        ],
+        "entry": "E-PROD-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-PROD-Q3-p4-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Production register",
+    "handwritten": true,
+    "expected": [
+      {
+        "role": "production",
+        "value": "400",
+        "unit": "t",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-PROD-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EXP-7731-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Commercial invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "shipment",
+        "value": "20000",
+        "unit": "kg",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.4895,
+          0.2657
+        ],
+        "entry": "E-SHIP-7731"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EXP-7731-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Commercial invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "shipment",
+        "value": "20000",
+        "unit": "kg",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SHIP-7731"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EXP-7731-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Commercial invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "shipment",
+        "value": "20000",
+        "unit": "kg",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.4895,
+          0.2657
+        ],
+        "entry": "E-SHIP-7731"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EXP-7731-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Commercial invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "shipment",
+        "value": "20000",
+        "unit": "kg",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-SHIP-7731"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EB-Q3-p1-clean.png",
+    "variant": "clean",
+    "doc_type": "Electricity bill",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "electricity",
+        "value": "310000",
+        "unit": "kWh",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.504,
+          0.2657
+        ],
+        "entry": "E-EB-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EB-Q3-p1-rotated.png",
+    "variant": "rotated",
+    "doc_type": "Electricity bill",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "electricity",
+        "value": "310000",
+        "unit": "kWh",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-EB-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EB-Q3-p1-lowquality.jpg",
+    "variant": "lowquality",
+    "doc_type": "Electricity bill",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "electricity",
+        "value": "310000",
+        "unit": "kWh",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.504,
+          0.2657
+        ],
+        "entry": "E-EB-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-EB-Q3-p1-photo.jpg",
+    "variant": "photo",
+    "doc_type": "Electricity bill",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "electricity",
+        "value": "310000",
+        "unit": "kWh",
+        "page": 1,
+        "bbox": null,
+        "entry": "E-EB-Q3"
+      }
+    ]
+  },
+  {
+    "file": "DOC-WR-1302-multiline-clean.png",
+    "variant": "multiline",
+    "doc_type": "Purchase invoice",
+    "handwritten": false,
+    "expected": [
+      {
+        "role": "precursor_purchase",
+        "value": "42.500",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.7177,
+          0.2976
+        ],
+        "entry": "L1"
+      },
+      {
+        "role": "precursor_purchase",
+        "value": "37.250",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.3164,
+          0.7177,
+          0.3307
+        ],
+        "entry": "L2"
+      },
+      {
+        "role": "precursor_purchase",
+        "value": "18.000",
+        "unit": "t",
+        "page": 1,
+        "bbox": [
+          0.0645,
+          0.3495,
+          0.7266,
+          0.3637
+        ],
+        "entry": "L3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,498 @@
+{
+  "_notice": "FICTITIOUS DEMO DATA. Not a real company, shipment or document. All regulatory values are placeholders.",
+  "config": {
+    "company": "Demo Fasteners Pvt Ltd (fictitious), Pithampur",
+    "product_name": "Threaded steel bolts M12",
+    "product_cn8": "73181595",
+    "origin": "IN",
+    "year": 2026,
+    "reporting_period": "Jul-Sep 2026 (illustrative partial period - software demo, not a verified annual calculation)",
+    "shared_furnace": false,
+    "grid": "INDIA_NATIONAL",
+    "apply_precursor_markup": false,
+    "precursors": [
+      {
+        "key": "wire_rod_nonalloy",
+        "name": "Non-alloy wire rod SAE1018 (Supplier A)",
+        "cn8": "72139110",
+        "origin": "IN",
+        "supplier": "Supplier A Steel (fictitious)",
+        "classification_note": "Exact 8-digit subheading depends on diameter and steel grade; confirm against the invoice and the CN."
+      },
+      {
+        "key": "wire_rod_boron",
+        "name": "Boron wire rod SAE10B21 (Supplier A)",
+        "cn8": "72279010",
+        "origin": "IN",
+        "supplier": "Supplier A Steel (fictitious)",
+        "classification_note": "Invoice shows HSN 7213, but SAE10B21 is a boron steel. With boron at or above 0.0008% it is alloy steel (likely 7227 90 10). Confirm boron content from the mill test certificate."
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "DOC-LPG-0712",
+      "type": "Fuel invoice",
+      "title": "LPG invoice 0712 (bulk, July)",
+      "pages": 1,
+      "page_files": {
+        "1": "data/sample/documents/DOC-LPG-0712-p1.png"
+      },
+      "page_sha256": {
+        "1": "2fdf9305644025ffc5cbf9ace5b0f952f32e86490768b3d31381caf3859ef8f2"
+      }
+    },
+    {
+      "id": "DOC-LPG-0903",
+      "type": "Fuel invoice",
+      "title": "LPG invoice 0903 (bulk, September)",
+      "pages": 1,
+      "page_files": {
+        "1": "data/sample/documents/DOC-LPG-0903-p1.png"
+      },
+      "page_sha256": {
+        "1": "286c99ea356e6ad5678529069b3521356bf7cadf45e0e681e7d819ee72570fe2"
+      }
+    },
+    {
+      "id": "DOC-HSD-0815",
+      "type": "Fuel invoice",
+      "title": "Diesel (HSD) invoice 0815, captive genset",
+      "pages": 1,
+      "page_files": {
+        "1": "data/sample/documents/DOC-HSD-0815-p1.png"
+      },
+      "page_sha256": {
+        "1": "89e62615bfce7adc9a463825ed8ec1a4812dc469baad3a4c02ef6625656cbcd3"
+      }
+    },
+    {
+      "id": "DOC-WR-1101",
+      "type": "Purchase invoice",
+      "title": "Wire rod invoice 1101",
+      "pages": 2,
+      "page_files": {
+        "1": "data/sample/documents/DOC-WR-1101-p1.png"
+      },
+      "page_sha256": {
+        "1": "bdb153324d16d17ffb5ec1ff761fe5e7dae7094cff40cc9d9c958628edb0a270"
+      }
+    },
+    {
+      "id": "DOC-WR-1188",
+      "type": "Purchase invoice",
+      "title": "Wire rod invoice 1188",
+      "pages": 2,
+      "page_files": {
+        "1": "data/sample/documents/DOC-WR-1188-p1.png"
+      },
+      "page_sha256": {
+        "1": "ee3f418bfcc588d4db816ef1a2a75491baeae051f361731a24441b7559521248"
+      }
+    },
+    {
+      "id": "DOC-WR-1240",
+      "type": "Purchase invoice",
+      "title": "Wire rod invoice 1240",
+      "pages": 2,
+      "page_files": {
+        "1": "data/sample/documents/DOC-WR-1240-p1.png"
+      },
+      "page_sha256": {
+        "1": "f47e9696163cec7b58b36356c6de7e92c9cce2421bba685d65512f5050a570ab"
+      }
+    },
+    {
+      "id": "DOC-STOCK-Q3",
+      "type": "Stock register",
+      "title": "Raw material stock register, Q3",
+      "pages": 3,
+      "page_files": {
+        "1": "data/sample/documents/DOC-STOCK-Q3-p1.png",
+        "3": "data/sample/documents/DOC-STOCK-Q3-p3.png"
+      },
+      "page_sha256": {
+        "1": "8f643cfa039486f650bec978e9919a1ead829ae147fb614177aa420f48785afe",
+        "3": "51fbd04f2dc475ba79702122e606237514c3b126252e4fcdddd9c7d6bd6d3050"
+      }
+    },
+    {
+      "id": "DOC-SUP-A-EM",
+      "type": "Supplier emissions communication",
+      "title": "Supplier A emissions data sheet 2026",
+      "pages": 1,
+      "page_files": {
+        "1": "data/sample/documents/DOC-SUP-A-EM-p1.png"
+      },
+      "page_sha256": {
+        "1": "220db162821c835cadc1d6d48feffd66e8512ae812cc209f8b18e7b222d20cf8"
+      }
+    },
+    {
+      "id": "DOC-PROD-Q3",
+      "type": "Production register",
+      "title": "Production register Q3 (partly handwritten)",
+      "pages": 4,
+      "page_files": {
+        "4": "data/sample/documents/DOC-PROD-Q3-p4.png"
+      },
+      "page_sha256": {
+        "4": "5ce026d2e0bd6c64de99e8eb7cec600ce3b605966aa0b05acf9b3ef721cc5d9d"
+      }
+    },
+    {
+      "id": "DOC-EXP-7731",
+      "type": "Commercial invoice",
+      "title": "Export invoice 7731 to EU buyer",
+      "pages": 1,
+      "page_files": {
+        "1": "data/sample/documents/DOC-EXP-7731-p1.png"
+      },
+      "page_sha256": {
+        "1": "7c40df1b5cec04a63f9894db0b04234a9af82279831efd36db8ff9cd3cd48772"
+      }
+    },
+    {
+      "id": "DOC-EB-Q3",
+      "type": "Electricity bill",
+      "title": "MPPKVVCL electricity bills Jul-Sep",
+      "pages": 3,
+      "page_files": {
+        "1": "data/sample/documents/DOC-EB-Q3-p1.png"
+      },
+      "page_sha256": {
+        "1": "485bb20655fc8d8a8efb67c1e639d8aafa98af082ae7ea9a6437a8f52de238fd"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "E-LPG-1",
+      "role": "fuel",
+      "value": "18",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-LPG-0712",
+      "page": 1,
+      "excerpt": "LPG Bulk Qty 18.000 MT",
+      "confidence": 0.97,
+      "meta": {
+        "fuel": "LPG",
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "document_number": "LPG/0712",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-LPG-2",
+      "role": "fuel",
+      "value": "12",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-LPG-0903",
+      "page": 1,
+      "excerpt": "LPG Bulk Qty 12.000 MT",
+      "confidence": 0.96,
+      "meta": {
+        "fuel": "LPG",
+        "bbox": [
+          0.0645,
+          0.2834,
+          0.3395,
+          0.2987
+        ],
+        "document_number": "LPG/0903",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-HSD-1",
+      "role": "fuel",
+      "value": "5",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-HSD-0815",
+      "page": 1,
+      "excerpt": "HSD 5.000 MT",
+      "confidence": 0.93,
+      "meta": {
+        "fuel": "DIESEL",
+        "bbox": [
+          0.0645,
+          0.2839,
+          0.2266,
+          0.2953
+        ],
+        "document_number": "HSD/0815",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-WR-1",
+      "role": "precursor_purchase",
+      "value": "150",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-WR-1101",
+      "page": 1,
+      "excerpt": "Wire rod 5.5 mm SAE1018, 150.000 MT, HSN 7213",
+      "confidence": 0.98,
+      "meta": {
+        "precursor": "wire_rod_nonalloy",
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "document_number": "WR/1101",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-WR-2",
+      "role": "precursor_purchase",
+      "value": "160",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-WR-1188",
+      "page": 1,
+      "excerpt": "Wire rod 6.5 mm SAE1018, 160.000 MT, HSN 7213",
+      "confidence": 0.98,
+      "meta": {
+        "precursor": "wire_rod_nonalloy",
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.6379,
+          0.2645
+        ],
+        "document_number": "WR/1188",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-WR-3",
+      "role": "precursor_purchase",
+      "value": "140",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-WR-1240",
+      "page": 1,
+      "excerpt": "Wire rod 8.0 mm SAE10B21, 140.000 MT, HSN 7213",
+      "confidence": 0.97,
+      "meta": {
+        "precursor": "wire_rod_boron",
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.654,
+          0.2645
+        ],
+        "document_number": "WR/1240",
+        "line_id": "1",
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-STK-OPEN-NA",
+      "role": "precursor_opening_stock",
+      "value": "30",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-STOCK-Q3",
+      "page": 1,
+      "excerpt": "Opening balance 01-Jul wire rod SAE1018 30.0 MT",
+      "confidence": 0.94,
+      "meta": {
+        "precursor": "wire_rod_nonalloy",
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6347,
+          0.1995
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-STK-OPEN-B",
+      "role": "precursor_opening_stock",
+      "value": "10",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-STOCK-Q3",
+      "page": 1,
+      "excerpt": "Opening balance 01-Jul wire rod SAE10B21 10.0 MT",
+      "confidence": 0.94,
+      "meta": {
+        "precursor": "wire_rod_boron",
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6508,
+          0.2326
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-STK-CLOSE-NA",
+      "role": "precursor_closing_stock",
+      "value": "40",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-STOCK-Q3",
+      "page": 3,
+      "excerpt": "Closing balance 30-Sep wire rod SAE1018 40.0 MT",
+      "confidence": 0.94,
+      "meta": {
+        "precursor": "wire_rod_nonalloy",
+        "bbox": [
+          0.0645,
+          0.1842,
+          0.6363,
+          0.1995
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-STK-CLOSE-B",
+      "role": "precursor_closing_stock",
+      "value": "10",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-STOCK-Q3",
+      "page": 3,
+      "excerpt": "Closing balance 30-Sep wire rod SAE10B21 10.0 MT",
+      "confidence": 0.94,
+      "meta": {
+        "precursor": "wire_rod_boron",
+        "bbox": [
+          0.0645,
+          0.2172,
+          0.6516,
+          0.2326
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-SUP-A-NA",
+      "role": "precursor_supplier_see",
+      "value": "2.20",
+      "unit": "tCO2e/t",
+      "status": "documented",
+      "source": "DOC-SUP-A-EM",
+      "page": 1,
+      "excerpt": "Wire rod SAE1018, specific direct embedded emissions 2.20 tCO2e/t (unverified, 2026 YTD)",
+      "confidence": 0.95,
+      "meta": {
+        "precursor": "wire_rod_nonalloy",
+        "verified": "no",
+        "bbox": [
+          0.0645,
+          0.2834,
+          1.1016,
+          0.2987
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-SUP-A-B",
+      "role": "precursor_supplier_see",
+      "value": "2.20",
+      "unit": "tCO2e/t",
+      "status": "documented",
+      "source": "DOC-SUP-A-EM",
+      "page": 1,
+      "excerpt": "Wire rod SAE10B21, specific direct embedded emissions 2.20 tCO2e/t (unverified, 2026 YTD)",
+      "confidence": 0.95,
+      "meta": {
+        "precursor": "wire_rod_boron",
+        "verified": "no",
+        "bbox": [
+          0.0645,
+          0.3164,
+          1.1169,
+          0.3318
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-PROD-Q3",
+      "role": "production",
+      "value": "400",
+      "unit": "t",
+      "status": "needs_review",
+      "source": "DOC-PROD-Q3",
+      "page": 4,
+      "excerpt": "Q3 total finished bolts: 400 t (handwritten total)",
+      "confidence": 0.62,
+      "meta": {
+        "handwritten": "yes",
+        "bbox": [
+          0.0645,
+          0.2509,
+          0.7355,
+          0.2702
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-SHIP-7731",
+      "role": "shipment",
+      "value": "20",
+      "unit": "t",
+      "status": "documented",
+      "source": "DOC-EXP-7731",
+      "page": 1,
+      "excerpt": "CN 7318 15 95, net weight 20,000 kg",
+      "confidence": 0.97,
+      "meta": {
+        "buyer": "EU buyer (fictitious)",
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.4895,
+          0.2657
+        ],
+        "bbox_source": "rendered"
+      }
+    },
+    {
+      "id": "E-EB-Q3",
+      "role": "electricity",
+      "value": "310",
+      "unit": "MWh",
+      "status": "documented",
+      "source": "DOC-EB-Q3",
+      "page": 1,
+      "excerpt": "Units consumed Jul-Sep: 3,10,000 kWh",
+      "confidence": 0.95,
+      "meta": {
+        "bbox": [
+          0.0645,
+          0.2503,
+          0.504,
+          0.2657
+        ],
+        "bbox_source": "rendered"
+      }
+    }
+  ]
+}

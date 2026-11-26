@@ -1,0 +1,3 @@
+fuel,t_per_kl,source,is_placeholder
+DIESEL,0.84,"Indicative only - use the density printed on the supplier invoice",true
+FURNACE_OIL,0.95,"Indicative only - use the density printed on the supplier invoice",true
