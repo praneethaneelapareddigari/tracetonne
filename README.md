@@ -23,6 +23,10 @@ supplier emissions sheet and production register. TraceTonne:
 > banner until they are replaced from the official texts (see `docs/sources.md`). The sample company,
 > documents and numbers are fictitious.
 
+## Demo video
+
+3-minute narrated walkthrough: [watch the demo](VIDEO_URL) (script in `docs/demo_video_script.md`).
+
 ## Run it
 
 ```bash
